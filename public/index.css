@@ -1,45 +1,45 @@
 .slide-in-from-top {
-    animation: slideInFromTop 0.2s ease-out forwards;
+  animation: slideInFromTop 0.2s ease-out forwards;
 }
 
 @keyframes slideInFromTop {
-    0% {
-        transform: translateY(-150%);
-    }
+  0% {
+    transform: translateY(-150%);
+  }
 
-    100% {
-        transform: translateY(0);
-    }
+  100% {
+    transform: translateY(0);
+  }
 }
 
 .slide-out-to-top {
-    animation: slideOutToTop 0.2s ease-out forwards;
+  animation: slideOutToTop 0.2s ease-out forwards;
 }
 
 @keyframes slideOutToTop {
-    0% {
-        transform: translateY(0);
-    }
+  0% {
+    transform: translateY(0);
+  }
 
-    100% {
-        transform: translateY(-150%);
-    }
+  100% {
+    transform: translateY(-150%);
+  }
 }
 
 /* Scrollbar Styles */
 ::-webkit-scrollbar {
-    width: 8px;
+  width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-    background: black;
+  background: black;
 }
 
 ::-webkit-scrollbar-thumb {
-    background: black;
-    border-radius: 4px;
+  background: black;
+  border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: #434343;
+  background: #434343;
 }
